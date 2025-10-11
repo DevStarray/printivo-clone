@@ -226,7 +226,7 @@ section{
   align-items: center;
   gap:1.8rem;
 }
-.print-shop h3, .about-section h3{
+.print-shop h3, .about-section h3, .count-section h3, .feature-section h3{
   font-family:  'DM serif text', serif;
   font-size: 2.4rem;
   font-weight: 400;
@@ -247,7 +247,7 @@ section{
   background-color: #e7f5ff;
   padding: 5rem 10rem;
 }
-.about-container{
+.about-container, .count-container{
   display: flex;
   justify-content: space-around;
   align-items: flex-start;
@@ -261,26 +261,57 @@ section{
   font-size: 4rem;
 }
 
-.about-text-box{
-  height: 15rem;
+.about-text-box, .count-text-box{
+  height: 12rem;
   width: 25.6rem;
   text-align: left;
   font-size: 1.6rem;
   line-height: 1.2;
 }
-.about-text-box h5{
+.about-text-box h5, .count-text-box h5{
   font-weight: 600;
   font-size: 1.6rem;
   line-height: 1.25rem;
   margin-bottom: 1.2rem;
 }
-.about-text-box a{
+.about-text-box a, .count-text-box a{
   text-decoration: none;
   color: #339af0;
 }
-.about-container-box{
+.about-container-box, .count-container-box{
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 4rem;
+}
+
+/* count section */
+
+.count-container{
+  box-shadow: none;
+  width: 32rem;
+  gap: 1.4rem;
+}
+.count-text-box p{
+  color: #868e96;
+}
+.count-icon img{
+  height: 6rem;
+  weight: 6rem;
+}
+/* Feature section */
+.feature-section{
+  background-color:#ced4da;
+  padding: 5rem 10rem;
+}
+.feature-container-box{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.feature-container p{
+  margin-top: 1.2rem;
+}
+.feature-container  p a{
+  color:#343a40;
 }
