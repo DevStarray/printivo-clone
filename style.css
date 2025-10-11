@@ -226,12 +226,61 @@ section{
   align-items: center;
   gap:1.8rem;
 }
-.print-shop h3{
+.print-shop h3, .about-section h3{
   font-family:  'DM serif text', serif;
-  font-size: 1.8rem;
+  font-size: 2.4rem;
   font-weight: 400;
   margin-bottom: 2rem;
 }
-.print-shop h2{
+.print-shop p{
+  font-size: 1.8rem;
+  line-height: 1.5;
+}
+.feature{
+  margin: 0 auto;
+  display: block;
+  padding-left: 8rem;
+}
+
+/* about section */
+.about-section{
+  background-color: #e7f5ff;
+  padding: 5rem 10rem;
+}
+.about-container{
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  background-color: #fff;
+  box-shadow: 0 1rem 3rem 0 rgba(0,0,0,0.1);
+  width:34.3rem;
+  height: 15rem;
+  padding: 1.2rem;
+}
+.fa-square-twitter{
+  font-size: 4rem;
+}
+
+.about-text-box{
+  height: 15rem;
+  width: 25.6rem;
+  text-align: left;
   font-size: 1.6rem;
+  line-height: 1.2;
+}
+.about-text-box h5{
+  font-weight: 600;
+  font-size: 1.6rem;
+  line-height: 1.25rem;
+  margin-bottom: 1.2rem;
+}
+.about-text-box a{
+  text-decoration: none;
+  color: #339af0;
+}
+.about-container-box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
 }
