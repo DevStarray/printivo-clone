@@ -226,7 +226,7 @@ body {
   align-items: center;
   gap:1.8rem;
 }
-.print-shop h3, .about-section h3, .count-section h3, .feature-section h3{
+.print-shop h3, .about-section h3, .count-section h3, .feature-section h3 , .reseller-form-box h3{
   font-family:  'DM serif text', serif;
   font-size: 2.4rem;
   font-weight: 400;
@@ -268,7 +268,7 @@ body {
   font-size: 1.6rem;
   line-height: 1.2;
 }
-.about-text-box h5, .count-text-box h5{
+.about-text-box h5, .count-text-box h5,.reseller-img-box h5{
   font-weight: 600;
   font-size: 1.6rem;
   line-height: 1.25rem;
@@ -364,5 +364,63 @@ section #feature{
   background-color:#ced4da;
 }
 .copyright p{
+  font-size: 
+}
+
+/* reseller  */
+.reseller-form-box{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.label-box{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.reseller-text-box p{
   font-size: 1.6rem;
+  line-height: 2rem;
+  margin-bottom: 4rem;
+}
+
+.label-box label{
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+.reseller-text-box label input{
+  display: inline-block;
+  height: 2rem;
+  padding: 2rem 4rem 2rem 1rem;
+  margin: .8rem .8rem 0 0;
+
+}
+.reseller-img-box img{
+  display: inline-block;
+  margin-bottom: 2.4rem;
+}
+.reseller-img-box ul li{
+  list-style: none;
+  font-size: 1.8rem;
+  line-height: 2.4rem;
+}
+.button-box{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 2rem;
+
+}
+.button-box p{
+  text-align: center;
+  color:#207e30;
+}
+.button-box button{
+  height: 6rem;
+  padding: 1.2rem 2.4rem;
+  border-radius: .4rem;
+  border: none;
+  background-color: #0c3256;
+  color: #fff;
 }
