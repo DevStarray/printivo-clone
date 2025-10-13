@@ -93,7 +93,7 @@ body {
 #signin{
   color: #ff8787;
 }
-section{
+.section{
   margin-bottom: 4.8rem;
 }
 /* Hero section */
@@ -300,6 +300,7 @@ section{
   weight: 6rem;
 }
 /* Feature section */
+
 .feature-section{
   background-color:#ced4da;
   padding: 5rem 10rem;
@@ -314,4 +315,54 @@ section{
 }
 .feature-container  p a{
   color:#343a40;
+}
+section #feature{
+  margin-bottom: 0;
+}
+
+/* Footer */
+.footer-box{
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  background-color: #074450;
+  padding-top: 2rem;
+}
+.footer-box li{
+  list-style: none;
+  line-height: 2
+}
+
+.footer-box li a{
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-box h5{
+  font-weight: bold;
+  margin-bottom: 1.6rem;
+  color: #e9ecef;
+}
+
+.follow-img-box{
+  display: flex;
+  justify-items: space-between;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+.footer-img{
+  width: 20rem;
+  display: inline-block;
+  margin-bottom: 2rem;
+}
+.copyright{
+  height: 4.8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color:#ced4da;
+}
+.copyright p{
+  font-size: 1.6rem;
 }
