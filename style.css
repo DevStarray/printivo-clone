@@ -342,6 +342,7 @@ section #feature{
   font-weight: bold;
   margin-bottom: 1.6rem;
   color: #e9ecef;
+  font-size: 1.8rem;
 }
 
 .follow-img-box{
@@ -394,6 +395,7 @@ section #feature{
   height: 2rem;
   padding: 2rem 4rem 2rem 1rem;
   margin: .8rem .8rem 0 0;
+  border: 1px solid #ced4da;
 
 }
 .reseller-img-box img{
